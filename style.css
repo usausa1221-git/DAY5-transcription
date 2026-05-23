@@ -1,0 +1,121 @@
+/* 基本設定 */
+body {
+    font-family: sans-serif;
+    background-color: #f5f7f9;
+    color: #333;
+    margin: 0;
+    padding: 16px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* カード型デザイン */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-top: 0;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.note {
+    font-size: 12px;
+    color: #666;
+    margin-top: -5px;
+}
+
+/* 入力フォーム */
+label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+/* ボタン */
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #e2e8f0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.primary-btn {
+    width: 100%;
+    background-color: #3b82f6;
+    color: white;
+    font-size: 16px;
+    padding: 14px;
+    margin-top: 10px;
+}
+
+.copy-btn {
+    width: 100%;
+    margin-top: 8px;
+    background-color: #10b981;
+    color: white;
+}
+
+/* 状態表示（隠す、エラーなど） */
+.hidden {
+    display: none !important;
+}
+
+.error {
+    color: #ef4444;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.status-msg {
+    font-size: 12px;
+    color: #10b981;
+    margin-left: 10px;
+}
+
+/* 結果表示の箱 */
+.result-box {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 12px;
+    border-radius: 6px;
+    min-height: 50px;
+    white-space: pre-wrap;
+    font-size: 14px;
+    line-height: 1.6;
+}

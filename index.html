@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>講義音声ノートAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>講義音声ノートAI</h1>
+
+        <section class="card">
+            <h2>⚙️ 初期設定</h2>
+            <p class="note">※APIキーはブラウザ内にのみ保存されます</p>
+            <label for="apiKey">Gemini APIキー:</label>
+            <input type="password" id="apiKey" placeholder="AIzaSy...">
+            <button id="saveKeyBtn">キーを保存</button>
+            <span id="keyStatus" class="status-msg"></span>
+        </section>
+
+        <section class="card">
+            <h2>📝 音声の入力</h2>
+            <label for="lectureName">講義名（任意）:</label>
+            <input type="text" id="lectureName" placeholder="例：経済学基礎 第1回">
+
+            <label for="audioFile">音声ファイル（必須）:</label>
+            <input type="file" id="audioFile" accept="audio/*">
+
+            <button id="submitBtn" class="primary-btn">実行する</button>
+            <div id="loading" class="hidden">処理中...（数十秒かかります）</div>
+            <div id="errorMessage" class="error hidden"></div>
+        </section>
+
+        <section class="card hidden" id="resultSection">
+            <h2>✨ 結果</h2>
+
+            <h3>文字起こし</h3>
+            <div class="result-box" id="transcriptOutput">ここに文字起こしが表示されます。</div>
+            <button class="copy-btn" id="copyTranscriptBtn">文字起こしをコピー</button>
+
+            <h3>要約・要点</h3>
+            <div class="result-box" id="summaryOutput">ここに要約と要点が表示されます。</div>
+            <button class="copy-btn" id="copySummaryBtn">要約・要点をコピー</button>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
